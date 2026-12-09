@@ -1,0 +1,4 @@
+﻿glue_crawler_name = "mercadofacil-gold-crawler"
+glue_database_name = "mercadofacil"
+glue_job_name = "mercadofacil-etl"
+s3_bucket_name = "mercadofacil-6325238-bigdata-2026"

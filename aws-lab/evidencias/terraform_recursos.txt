@@ -1,0 +1,4 @@
+﻿aws_glue_catalog_database.mercadofacil
+aws_glue_crawler.mercadofacil
+aws_glue_job.mercadofacil
+terraform_data.s3_bucket

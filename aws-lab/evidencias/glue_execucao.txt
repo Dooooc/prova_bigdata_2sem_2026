@@ -1,0 +1,8 @@
+﻿{
+    "JobName": "mercadofacil-etl",
+    "JobRunId": "jr_9f8db38deac8626ddc588f509df3e75e2194913da1d79046755890003d1a14ce",
+    "State": "SUCCEEDED",
+    "Error": null,
+    "Started": "2026-12-06T14:24:43.055000-03:00",
+    "Completed": "2026-12-06T14:26:14.758000-03:00"
+}

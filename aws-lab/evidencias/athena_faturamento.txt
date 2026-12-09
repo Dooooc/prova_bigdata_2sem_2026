@@ -1,0 +1,235 @@
+﻿{
+    "ResultSet": {
+        "Rows": [
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "product_id"
+                    },
+                    {
+                        "VarCharValue": "quantidade_vendas"
+                    },
+                    {
+                        "VarCharValue": "faturamento"
+                    },
+                    {
+                        "VarCharValue": "title"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "2011"
+                    },
+                    {
+                        "VarCharValue": "9"
+                    },
+                    {
+                        "VarCharValue": "3889.8100000000004"
+                    },
+                    {
+                        "VarCharValue": "super mochila acme"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "2037"
+                    },
+                    {
+                        "VarCharValue": "4"
+                    },
+                    {
+                        "VarCharValue": "1477.46"
+                    },
+                    {
+                        "VarCharValue": "super tenis acme"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "2006"
+                    },
+                    {
+                        "VarCharValue": "3"
+                    },
+                    {
+                        "VarCharValue": "1425.26"
+                    },
+                    {
+                        "VarCharValue": "ultra livro globex"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "2021"
+                    },
+                    {
+                        "VarCharValue": "4"
+                    },
+                    {
+                        "VarCharValue": "1015.29"
+                    },
+                    {
+                        "VarCharValue": "super fone globex"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "2020"
+                    },
+                    {
+                        "VarCharValue": "2"
+                    },
+                    {
+                        "VarCharValue": "958.97"
+                    },
+                    {
+                        "VarCharValue": "basico monitor umbrella"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "2032"
+                    },
+                    {
+                        "VarCharValue": "2"
+                    },
+                    {
+                        "VarCharValue": "950.74"
+                    },
+                    {
+                        "VarCharValue": "mega camiseta umbrella"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "2022"
+                    },
+                    {
+                        "VarCharValue": "3"
+                    },
+                    {
+                        "VarCharValue": "928.01"
+                    },
+                    {
+                        "VarCharValue": "basico livro globex"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "2000"
+                    },
+                    {
+                        "VarCharValue": "2"
+                    },
+                    {
+                        "VarCharValue": "705.4100000000001"
+                    },
+                    {
+                        "VarCharValue": "mega tenis acme"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "2001"
+                    },
+                    {
+                        "VarCharValue": "2"
+                    },
+                    {
+                        "VarCharValue": "668.46"
+                    },
+                    {
+                        "VarCharValue": "premium livro acme"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "2012"
+                    },
+                    {
+                        "VarCharValue": "2"
+                    },
+                    {
+                        "VarCharValue": "657.98"
+                    },
+                    {
+                        "VarCharValue": "ultra panela umbrella"
+                    }
+                ]
+            }
+        ],
+        "ResultSetMetadata": {
+            "ColumnInfo": [
+                {
+                    "CatalogName": "hive",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "product_id",
+                    "Label": "product_id",
+                    "Type": "bigint",
+                    "Precision": 19,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "hive",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "quantidade_vendas",
+                    "Label": "quantidade_vendas",
+                    "Type": "bigint",
+                    "Precision": 19,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "hive",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "faturamento",
+                    "Label": "faturamento",
+                    "Type": "double",
+                    "Precision": 17,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "hive",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "title",
+                    "Label": "title",
+                    "Type": "varchar",
+                    "Precision": 2147483647,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": true
+                }
+            ]
+        }
+    },
+    "UpdateCount": 0
+}

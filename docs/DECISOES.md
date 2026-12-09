@@ -10,12 +10,18 @@
 
 | Campo | O que escrever |
 |---|---|
-| **Problema** | O que o estágio precisa resolver, em uma frase, com o contexto dos dados. |
-| **Escolha** | O que você usou (ferramenta, API, técnica ou modelo) e como ficou o desenho. |
-| **Alternativas consideradas** | Ao menos uma outra opção real, e o que ela faria diferente. |
-| **Por que a escolha** | Argumentos ligados ao problema e aos dados, com números ou testes seus quando possível. |
-| **Limitações e riscos** | Onde a sua escolha falha, fica cara ou não escala. |
-| **O que mudaria em outro cenário** | Que mudança nos dados ou nos requisitos faria você trocar de escolha. |
+| **Problema** |O problema encontrado foi a alta demanda de dados e a falta de organização deles, dificultando o processamento e a análise das informações. |
+
+| **Escolha** |Foi escolhido utilizar os serviços da AWS, como S3 para armazenar os dados no formato Parquet, Glue para catalogar e organizar as informações e Athena para realizar consultas SQL. Dessa forma, foi criado um pipeline em que os dados são armazenados, catalogados e posteriormente consultados para gerar análises.|
+
+| **Alternativas consideradas** |Uma alternativa seria utilizar Python com Pandas e arquivos CSV para armazenar e processar os dados localmente. Essa opção seria mais simples e adequada para pequenos volumes de dados, porém poderia apresentar limitações de memória e desempenho conforme a quantidade de informações aumentasse. |
+
+| **Por que a escolha** |
+A escolha foi feita porque a AWS permite trabalhar com grandes volumes de dados. O Parquet melhora a eficiência das consultas por organizar os dados em colunas, permitindo ler apenas as informações necessárias. O Glue facilita a catalogação e o Athena permite realizar consultas SQL para analisar os dados de vendas.
+
+| **Limitações e riscos** |A solução pode apresentar custos elevados dependendo do volume de dados armazenados e da quantidade de consultas realizadas. Além disso, exige conhecimento técnico para configuração e manutenção dos serviços e pode gerar dependência da infraestrutura da AWS.|
+
+| **O que mudaria em outro cenário** | Se a MercadoFacil trabalhasse com um volume pequeno de dados, como 300 vendas por mês, eu optaria por Python com Pandas, pois seria uma solução mais simples, econômica e suficiente para processar essas informações, evitando custos e complexidade desnecessários com serviços da AWS. |
 
 ### Exemplo de forma (domínio fictício, não faz parte da prova)
 

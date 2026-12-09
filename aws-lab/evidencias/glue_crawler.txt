@@ -1,0 +1,11 @@
+﻿{
+    "Name": "mercadofacil-gold-crawler",
+    "State": "READY",
+    "LastCrawl": {
+        "Status": "SUCCEEDED",
+        "LogGroup": "/aws-glue/crawlers",
+        "LogStream": "mercadofacil-gold-crawler",
+        "MessagePrefix": "fb7aecea-41af-4361-a392-fcc534655908",
+        "StartTime": "2026-12-06T14:46:44-03:00"
+    }
+}

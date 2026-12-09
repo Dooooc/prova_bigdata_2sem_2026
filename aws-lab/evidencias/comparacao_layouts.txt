@@ -1,0 +1,27 @@
+﻿COMPARACAO DE LAYOUTS - ATHENA
+Data: 06/12/2026
+Filtro utilizado: category = 'casa'
+
+LAYOUT SEM PARTICIONAMENTO
+QueryExecutionId: 29f436c6-620a-4e91-83c7-80f51f05c1ce
+Status: SUCCEEDED
+Bytes lidos: 153
+Tempo: 465 ms
+
+LAYOUT PARTICIONADO
+QueryExecutionId: ff68f1f7-c0b6-4fe9-85f5-9f9bf05dc6ae
+Status: SUCCEEDED
+Bytes lidos: 39
+Tempo: 578 ms
+
+RESULTADO
+Categoria: casa
+Receita: 6846.0999999999985
+
+REDUCAO DE DADOS LIDOS
+74,5%
+
+OBSERVACAO
+O conjunto utilizado e pequeno. O overhead de execucao pode
+influenciar o tempo; os resultados nao permitem concluir que
+um layout sera mais rapido em grandes volumes.
